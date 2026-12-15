@@ -1,62 +1,63 @@
-# 👋 Hi, I'm Disha Gupta
+<p align="center">
+  <img src="assets/banner.svg" alt="hi, i'm disha" width="100%"/>
+</p>
 
-🎓 Computer Science Student | 💻 Frontend Developer | 🚀 Passionate about Building Modern Web Experiences
+# Hi, I'm Disha! 🙋🏻‍♀️
 
-## 🧭 Objective
+> 👩🏻‍💻 Software Engineer building backends that (try to) think
+> 🎓 B.Tech CSE graduate, class of 2026
+> 🤖 Learning to weave AI into backend systems
+> ☕ Fueled by coffee, music & a little bit of dance
+> 📍 Delhi, India · she/her
 
-Detail-oriented and passionate Computer Science student seeking a Software Developer role. Eager to contribute to user-centric, high-performance web applications in a collaborative and agile development environment.
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1800&color=F472B6&vCenter=true&width=560&lines=Shipping+code%2C+sipping+coffee+%E2%98%95;Teaching+my+backend+to+think+%F0%9F%A4%96;Minimal+code%2C+maximal+vibes+%E2%9C%A8;Dancing+through+the+stack+%F0%9F%92%83;Learning+to+build+cool+stuff+%F0%9F%A7%B1" alt="typing tagline"/>
+</p>
 
+## 🎧 Coding Playlist
 
-## 🛠️ Technical Skills
+[![Spotify](https://img.shields.io/badge/SPOTIFY-PLAYLIST-1DB954?style=flat-square&logo=spotify&logoColor=white)](https://open.spotify.com/)
+<!-- replace the link above with your own playlist -->
 
-**Frontend Development:**  
-React.js, JavaScript (ES6+), HTML5, CSS3, React Router, Redux Toolkit, React Hooks
+## 💻 Tech Stack
 
-**Tools & Platforms:**  
-Git, GitHub, RESTful APIs, Firebase, Vite, JSON, Visual Studio Code
+![Linux](https://img.shields.io/badge/LINUX-F9A8D4?style=flat-square&logo=linux&logoColor=4a044e)
+![MongoDB](https://img.shields.io/badge/MONGODB-BBF7D0?style=flat-square&logo=mongodb&logoColor=14532d)
+![Express](https://img.shields.io/badge/EXPRESS-E9D5FF?style=flat-square&logo=express&logoColor=3b0764)
+![React](https://img.shields.io/badge/REACT-BAE6FD?style=flat-square&logo=react&logoColor=0c4a6e)
+![Node.js](https://img.shields.io/badge/NODE.JS-D9F99D?style=flat-square&logo=nodedotjs&logoColor=365314)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-FEF08A?style=flat-square&logo=javascript&logoColor=422006)
+![Java](https://img.shields.io/badge/JAVA-FED7AA?style=flat-square&logo=openjdk&logoColor=7c2d12)
+![C++](https://img.shields.io/badge/C++-C7D2FE?style=flat-square&logo=cplusplus&logoColor=1e1b4b)
+![SQL](https://img.shields.io/badge/SQL-FBCFE8?style=flat-square&logo=mysql&logoColor=500724)
+![DSA](https://img.shields.io/badge/DSA-DDD6FE?style=flat-square&logo=leetcode&logoColor=2e1065)
+![Git](https://img.shields.io/badge/GIT-FECACA?style=flat-square&logo=git&logoColor=7f1d1d)
+![GitHub](https://img.shields.io/badge/GITHUB-E5E7EB?style=flat-square&logo=github&logoColor=111827)
+![VS Code](https://img.shields.io/badge/VS_CODE-BFDBFE?style=flat-square&logo=visualstudiocode&logoColor=1e3a8a)
 
-**Best Practices:**  
-Responsive Web Design, Mobile-First Design, Cross-Browser Compatibility, DOM Manipulation, Debugging, Version Control, Agile Development, UI/UX Principles
+## 🚀 Featured Projects
 
-**Programming Fundamentals:**  
-Object-Oriented Programming (OOP), Data Structures & Algorithms (150+ LeetCode problems)
+- 🗒️ **[Notes App](https://github.com/Disha-arch/REPLACE-WITH-REPO-NAME)**: a clean notes app to capture ideas fast. *(MERN)*
+- 🎤 **[AI Interviewer](https://github.com/Disha-arch/REPLACE-WITH-REPO-NAME)**: an AI-powered mock interviewer that asks, listens and gives feedback. *(AI + backend)*
 
+## 🐍 Contribution Snake
 
-## 💼 Experience
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Disha-arch/Disha-arch/output/github-snake-dark.svg"/>
+    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/Disha-arch/Disha-arch/output/github-snake.svg"/>
+  </picture>
+</p>
 
-### 💻 Frontend Developer Intern  
-**Appinnovix | Nov 2024 - Jan 2025 | Lucknow, Uttar Pradesh**  
-- Built modular, scalable UI components using React.js, Hooks, and Redux Toolkit.  
-- Improved performance and accessibility across devices with responsive designs using HTML5, CSS3, and JavaScript.  
-- Integrated React Router for SPA navigation and collaborated in an Agile development team using Git.
+## 📊 GitHub Stats
 
+<p>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Disha-arch&show_icons=true&hide_border=true&count_private=true&bg_color=FFF5FA&title_color=EC6BA8&text_color=7A6A8A&icon_color=B79CED" alt="stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Disha-arch&layout=compact&hide_border=true&bg_color=FFF5FA&title_color=EC6BA8&text_color=7A6A8A" alt="top languages"/>
+</p>
 
-## 🚀 Projects
+## 💌 Let's Connect
 
-### 🛒 [E-commerce Webpage](https://github.com/Disha-arch/E-commerce-web-page)  
-Built with React.js, React Router, Redux Toolkit, and responsive UI design to enhance performance and accessibility.
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-C4B5FD?style=flat-square&logo=linkedin&logoColor=2e1065)](https://www.linkedin.com/in/disha-gupta-a4707b24a)
 
-### 🌐 [Personal Portfolio](https://github.com/Disha-arch/MyPortfolio)  
-Fully responsive portfolio showcasing skills and projects using HTML5, CSS3, and CSS animations.
-
-### 💄 [Landing Page – Blush Bloom](https://github.com/Disha-arch/Landing-Page-for-a-makeup-brand-Blush-Bloom)  
-Responsive landing page for a fictional makeup brand using AOS animations, showcasing modern UI/UX principles.
-
-
-## 📜 Certifications
-
-- **Complete JavaScript Course** – Jonas Schmedtmann ([Udemy Certificate](https://www.udemy.com/certificate/UC-fd2f7c2c-c02e-4b3e-9ee8-3fac8d5fa244/))
-- **Git Tutorial Certificate** – IBM SkillsBuild
-
-
-## 📫 Contact Me
-
-- 📍 Location: Delhi, India  
-- 📧 Email: [guptadisha.1009@gmail.com](mailto:guptadisha.1009@gmail.com)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/disha-gupta-a4707b24a/)  
-- 💻 [GitHub](https://github.com/Disha-arch)  
-- 🧠 [LeetCode](https://leetcode.com/u/vmHuIxu2zT/)
-
-## 🙋‍♀️ Fun Fact
-
-I love turning beautiful designs into functional web applications and solving real-world problems using elegant code!
+<p align="center"><sub>☕ 🎧 💃 ✨ thanks for stopping by, say hi, i don't bite ✨ 💃 🎧 ☕</sub></p>
